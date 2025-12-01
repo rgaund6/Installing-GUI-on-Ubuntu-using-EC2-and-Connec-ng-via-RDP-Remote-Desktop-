@@ -1,0 +1,2 @@
+# Installing-GUI-on-Ubuntu-using-EC2-and-Connec-ng-via-RDP-Remote-Desktop-
+A Graphical User Interface (GUI) is a visual way of interacting with a  computer, where users can perform tasks by clicking on icons, buttons, menus,  and windows instead of typing commands.   Remote Desktop Protocol (RDP) is a technology developed by Microsoft that  allows a user to access and control another computer from a different location. 
